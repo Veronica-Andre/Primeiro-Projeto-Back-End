@@ -1,0 +1,2 @@
+# Esse arquivo serve para dizer ao Git o que ele deve ignorar
+node_modules
